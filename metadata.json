@@ -1,0 +1,6 @@
+{
+  "name": "Smart Attendance Management System",
+  "description": "A modern, full-stack SaaS platform for tracking student and employee attendance with detailed role-based dashboards, interactive analytics, daily reports, and export tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
